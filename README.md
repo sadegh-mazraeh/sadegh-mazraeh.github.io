@@ -20,6 +20,10 @@ A responsive, trilingual (English, Persian, Arabic) static website starter.
 5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
 6. GitHub will show the public website address after deployment.
 
+## Contact details
+
+The contact section includes the email address and phone/WhatsApp number supplied by the site owner.
+
 ## Before publishing
 - Confirm the email address spelling and that it is publicly usable.
 - Confirm degree wording and academic details.
